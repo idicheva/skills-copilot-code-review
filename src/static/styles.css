@@ -23,6 +23,7 @@
 
   /* Feedback colors */
   --success: #2e7d32;
+  --success-strong: #1b5e20;
   --success-light: #e8f5e9;
   --warning: #ff9800;
   --warning-light: #fff3cd;
@@ -664,3 +665,12 @@ footer {
 #logout-button:hover {
   background-color: rgba(255, 255, 255, 0.3);
 }
+
+.announcement-banner {
+  background-color: var(--success-strong);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
